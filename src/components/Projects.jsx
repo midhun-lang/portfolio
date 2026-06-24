@@ -12,7 +12,7 @@ export default function Projects() {
     },
     {
       name: "React UI Practice",
-      desc: "Small UI components and experiments.",
+      desc: "UI components and experiments.",
       link: "https://github.com/midhun-lang",
     },
   ];

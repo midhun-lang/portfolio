@@ -1,9 +1,9 @@
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <h2>MyPortfolio</h2>
+      <h2 className="logo">Midhun.dev</h2>
 
-      <div>
+      <div className="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
